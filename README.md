@@ -1,0 +1,2 @@
+# aiscript
+gerador de roteiro 
