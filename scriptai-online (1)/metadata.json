@@ -1,0 +1,6 @@
+{
+  "name": "ScriptAI",
+  "description": "Gerador de roteiros para vídeos verticais e horizontais a partir de links de notícias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
